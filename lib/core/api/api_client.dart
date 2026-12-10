@@ -9,6 +9,9 @@ import 'interceptors.dart';
 import 'session_events.dart';
 
 /// Thin wrapper over [Dio] that always throws [ApiException].
+///
+/// Paths end with `/` (`jobs/`, `jobs/{id}/`): the site uses trailing
+/// slashes and answers other paths with a redirect.
 class ApiClient {
   ApiClient(this._dio);
 

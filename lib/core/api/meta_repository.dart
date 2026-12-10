@@ -9,7 +9,7 @@ class MetaRepository {
   final ApiClient _client;
 
   Future<AppMeta> fetch() async =>
-      AppMeta.fromJson(await _client.getJson('meta'));
+      AppMeta.fromJson(await _client.getJson('meta/'));
 }
 
 final metaRepositoryProvider = Provider<MetaRepository>(
